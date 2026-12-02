@@ -1,0 +1,32 @@
+EBENÉZER — CUIDADO ARTESANAL
+
+PROJETO COMPLETO
+
+ARQUIVOS PRINCIPAIS
+- index.html: página principal do site (usa os arquivos separados abaixo).
+- style.css: estilos, cores, layout e responsividade.
+- script.js: categorias, carrosséis, navegação, botões e formulário de feedback.
+- imagens/: logotipo e 31 fotografias originais (32 imagens no total).
+- index-autonomo.html: cópia autônoma de reserva, em um único arquivo.
+
+COMO ABRIR
+1. Extraia o ZIP inteiro para uma pasta.
+2. Não separe os arquivos: mantenha index.html, style.css, script.js e a pasta imagens juntos.
+3. Abra index.html com dois cliques para visualizar no navegador.
+
+CONFIGURAÇÕES DE CONTATO
+No começo de script.js existe o objeto CFG. Nele ficam os dados de WhatsApp,
+Instagram, e-mail e a configuração do Supabase para o formulário de feedback.
+Confira e atualize esses dados antes de publicar o site.
+
+FORMULÁRIO DE FEEDBACK
+O formulário valida os campos e prepara a fotografia escolhida. Para armazenar
+avaliações de forma permanente, é necessário configurar um projeto Supabase e
+preencher supabaseUrl e supabaseKey no objeto CFG, além de criar a tabela
+feedbacks com os campos esperados pelo código. Sem essa configuração, o envio
+mostra uma mensagem informando que está temporariamente indisponível.
+
+PUBLICAÇÃO
+Para publicar, envie a pasta completa para um serviço de hospedagem estática.
+Não envie apenas o index.html separado, pois a versão principal carrega o CSS,
+o JavaScript e as fotografias a partir dos caminhos relativos.
